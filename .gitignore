@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Persönliche / lokale Claude-Einstellungen
+.claude/settings.local.json
+
+# Playwright lokale Daten
+.playwright-mcp/
+
+# Node (falls später genutzt)
+node_modules/
